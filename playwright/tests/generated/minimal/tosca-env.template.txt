@@ -1,0 +1,4 @@
+# AI Generated Code by Deloitte + Cursor (BEGIN)
+# Tosca buffers → environment variables (copy to local shell or CI secrets — never commit values)
+
+# AI Generated Code by Deloitte + Cursor (END)

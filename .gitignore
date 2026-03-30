@@ -1,0 +1,9 @@
+out/
+node_modules/
+**/node_modules/
+__pycache__/
+*.pyc
+playwright-report/
+test-results/
+.env
+.env.*
