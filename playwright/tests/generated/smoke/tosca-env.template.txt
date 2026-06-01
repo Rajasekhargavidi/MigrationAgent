@@ -1,0 +1,1908 @@
+# AI Generated Code by Deloitte + Cursor (BEGIN)
+# Tosca buffers → environment variables (copy to local shell or CI secrets — never commit values)
+
+# PL[16:9 Asset]
+TOSCA_PL_16_9_ASSET=
+
+# PL[9:16 Asset]
+TOSCA_PL_9_16_ASSET=
+
+# PL[AccessibilityLabel]
+TOSCA_PL_ACCESSIBILITYLABEL=
+
+# PL[AccordionDescription]
+TOSCA_PL_ACCORDIONDESCRIPTION=
+
+# PL[AccordionImage]
+TOSCA_PL_ACCORDIONIMAGE=
+
+# PL[AccordionSubtitle]
+TOSCA_PL_ACCORDIONSUBTITLE=
+
+# PL[AccordionText]
+TOSCA_PL_ACCORDIONTEXT=
+
+# PL[AccordionTitle]
+TOSCA_PL_ACCORDIONTITLE=
+
+# PL[AccordionVideo]
+TOSCA_PL_ACCORDIONVIDEO=
+
+# PL[Account]
+TOSCA_PL_ACCOUNT=
+
+# PL[AccountID]
+TOSCA_PL_ACCOUNTID=
+
+# PL[ActiveCheckBox]
+TOSCA_PL_ACTIVECHECKBOX=
+
+# PL[Advanced]
+TOSCA_PL_ADVANCED=
+
+# PL[Alliances]
+TOSCA_PL_ALLIANCES=
+
+# PL[Alt Text]
+TOSCA_PL_ALT_TEXT=
+
+# PL[AltText]
+TOSCA_PL_ALTTEXT=
+
+# PL[Alternate text]
+TOSCA_PL_ALTERNATE_TEXT=
+
+# PL[Alternate text *]
+TOSCA_PL_ALTERNATE_TEXT=
+
+# PL[Analytics]
+TOSCA_PL_ANALYTICS=
+
+# PL[Anchor ID]
+TOSCA_PL_ANCHOR_ID=
+
+# PL[AnchorID]
+TOSCA_PL_ANCHORID=
+
+# PL[AnchorID1]
+TOSCA_PL_ANCHORID1=
+
+# PL[AnchorID2]
+TOSCA_PL_ANCHORID2=
+
+# PL[AnchorID3]
+TOSCA_PL_ANCHORID3=
+
+# PL[AnchorID4]
+TOSCA_PL_ANCHORID4=
+
+# PL[AnchorItem1]
+TOSCA_PL_ANCHORITEM1=
+
+# PL[AnchorItem2]
+TOSCA_PL_ANCHORITEM2=
+
+# PL[AnchorItem3]
+TOSCA_PL_ANCHORITEM3=
+
+# PL[AnchorItem4]
+TOSCA_PL_ANCHORITEM4=
+
+# PL[ArticleInfo]
+TOSCA_PL_ARTICLEINFO=
+
+# PL[Asset Path]
+TOSCA_PL_ASSET_PATH=
+
+# PL[Associated Text]
+TOSCA_PL_ASSOCIATED_TEXT=
+
+# PL[AssociationWithText]
+TOSCA_PL_ASSOCIATIONWITHTEXT=
+
+# PL[AttrName]
+TOSCA_PL_ATTRNAME=
+
+# PL[AuthorCount]
+TOSCA_PL_AUTHORCOUNT=
+
+# PL[Background Image]
+TOSCA_PL_BACKGROUND_IMAGE=
+
+# PL[Background color]
+TOSCA_PL_BACKGROUND_COLOR=
+
+# PL[Background colour Styles]
+TOSCA_PL_BACKGROUND_COLOUR_STYLES=
+
+# PL[BackgroundStyle]
+TOSCA_PL_BACKGROUNDSTYLE=
+
+# PL[BannerSize]
+TOSCA_PL_BANNERSIZE=
+
+# PL[Basic]
+TOSCA_PL_BASIC=
+
+# PL[BgImg]
+TOSCA_PL_BGIMG=
+
+# PL[BgImgSrc]
+TOSCA_PL_BGIMGSRC=
+
+# PL[BgType]
+TOSCA_PL_BGTYPE=
+
+# PL[Biography]
+TOSCA_PL_BIOGRAPHY=
+
+# PL[BlogCollection]
+TOSCA_PL_BLOGCOLLECTION=
+
+# PL[BluePrint]
+TOSCA_PL_BLUEPRINT=
+
+# PL[Body Message]
+TOSCA_PL_BODY_MESSAGE=
+
+# PL[Breadcrumb]
+TOSCA_PL_BREADCRUMB=
+
+# PL[Breadcrumb Font Colour]
+TOSCA_PL_BREADCRUMB_FONT_COLOUR=
+
+# PL[Breadcrumb L1]
+TOSCA_PL_BREADCRUMB_L1=
+
+# PL[Breadcrumb L2]
+TOSCA_PL_BREADCRUMB_L2=
+
+# PL[Breadcrumb L3]
+TOSCA_PL_BREADCRUMB_L3=
+
+# PL[Breadcrumb L4]
+TOSCA_PL_BREADCRUMB_L4=
+
+# PL[Breadcrumb font]
+TOSCA_PL_BREADCRUMB_FONT=
+
+# PL[BreadcrumbL1]
+TOSCA_PL_BREADCRUMBL1=
+
+# PL[BreadcrumbL2]
+TOSCA_PL_BREADCRUMBL2=
+
+# PL[BreadcrumbL3]
+TOSCA_PL_BREADCRUMBL3=
+
+# PL[BreadcrumbL4]
+TOSCA_PL_BREADCRUMBL4=
+
+# PL[Browser]
+TOSCA_PL_BROWSER=
+
+# PL[BtnLabel]
+TOSCA_PL_BTNLABEL=
+
+# PL[BtnLabel1]
+TOSCA_PL_BTNLABEL1=
+
+# PL[BtnLabel2]
+TOSCA_PL_BTNLABEL2=
+
+# PL[BtnLabel3]
+TOSCA_PL_BTNLABEL3=
+
+# PL[BtnLink]
+TOSCA_PL_BTNLINK=
+
+# PL[BtnLink1]
+TOSCA_PL_BTNLINK1=
+
+# PL[BtnLink2]
+TOSCA_PL_BTNLINK2=
+
+# PL[BtnLink3]
+TOSCA_PL_BTNLINK3=
+
+# PL[Button1]
+TOSCA_PL_BUTTON1=
+
+# PL[Button2]
+TOSCA_PL_BUTTON2=
+
+# PL[ButtonTitle]
+TOSCA_PL_BUTTONTITLE=
+
+# PL[C1-Easing]
+TOSCA_PL_C1_EASING=
+
+# PL[C1-Effects]
+TOSCA_PL_C1_EFFECTS=
+
+# PL[C2-Direction]
+TOSCA_PL_C2_DIRECTION=
+
+# PL[C2-Easing]
+TOSCA_PL_C2_EASING=
+
+# PL[C2-Effects]
+TOSCA_PL_C2_EFFECTS=
+
+# PL[CC]
+TOSCA_PL_CC=
+
+# PL[CTA Label1]
+TOSCA_PL_CTA_LABEL1=
+
+# PL[CTA Label2]
+TOSCA_PL_CTA_LABEL2=
+
+# PL[CTA Label3]
+TOSCA_PL_CTA_LABEL3=
+
+# PL[CTA V4]
+TOSCA_PL_CTA_V4=
+
+# PL[CTACount]
+TOSCA_PL_CTACOUNT=
+
+# PL[CTADescription]
+TOSCA_PL_CTADESCRIPTION=
+
+# PL[CTAIndex]
+TOSCA_PL_CTAINDEX=
+
+# PL[CTALabel]
+TOSCA_PL_CTALABEL=
+
+# PL[CTALink]
+TOSCA_PL_CTALINK=
+
+# PL[CTATitle]
+TOSCA_PL_CTATITLE=
+
+# PL[CTAType]
+TOSCA_PL_CTATYPE=
+
+# PL[CallOutText]
+TOSCA_PL_CALLOUTTEXT=
+
+# PL[Cancel|Done]
+TOSCA_PL_CANCEL_DONE=
+
+# PL[Caption]
+TOSCA_PL_CAPTION=
+
+# PL[CardRevealTitle]
+TOSCA_PL_CARDREVEALTITLE=
+
+# PL[CloudServices]
+TOSCA_PL_CLOUDSERVICES=
+
+# PL[Co-brandingImg]
+TOSCA_PL_CO_BRANDINGIMG=
+
+# PL[Co-brandingLink]
+TOSCA_PL_CO_BRANDINGLINK=
+
+# PL[CobrandAltText]
+TOSCA_PL_COBRANDALTTEXT=
+
+# PL[Cobranding]
+TOSCA_PL_COBRANDING=
+
+# PL[Cobranding Image path *]
+TOSCA_PL_COBRANDING_IMAGE_PATH=
+
+# PL[CobrandingImg]
+TOSCA_PL_COBRANDINGIMG=
+
+# PL[ColorTheme]
+TOSCA_PL_COLORTHEME=
+
+# PL[Column1]
+TOSCA_PL_COLUMN1=
+
+# PL[Column2]
+TOSCA_PL_COLUMN2=
+
+# PL[ColumnConfigCount]
+TOSCA_PL_COLUMNCONFIGCOUNT=
+
+# PL[ColumnLayout]
+TOSCA_PL_COLUMNLAYOUT=
+
+# PL[Columns]
+TOSCA_PL_COLUMNS=
+
+# PL[Comments]
+TOSCA_PL_COMMENTS=
+
+# PL[CompName]
+TOSCA_PL_COMPNAME=
+
+# PL[Company]
+TOSCA_PL_COMPANY=
+
+# PL[CompanyName]
+TOSCA_PL_COMPANYNAME=
+
+# PL[ComponentName]
+TOSCA_PL_COMPONENTNAME=
+
+# PL[ComponentName1]
+TOSCA_PL_COMPONENTNAME1=
+
+# PL[ComponentName2]
+TOSCA_PL_COMPONENTNAME2=
+
+# PL[Configuration]
+TOSCA_PL_CONFIGURATION=
+
+# PL[ContactDetails]
+TOSCA_PL_CONTACTDETAILS=
+
+# PL[Contactuslink]
+TOSCA_PL_CONTACTUSLINK=
+
+# PL[Container layout]
+TOSCA_PL_CONTAINER_LAYOUT=
+
+# PL[ContainerCount]
+TOSCA_PL_CONTAINERCOUNT=
+
+# PL[ContainerLocation]
+TOSCA_PL_CONTAINERLOCATION=
+
+# PL[Content]
+TOSCA_PL_CONTENT=
+
+# PL[Content Alignment]
+TOSCA_PL_CONTENT_ALIGNMENT=
+
+# PL[Content Type]
+TOSCA_PL_CONTENT_TYPE=
+
+# PL[ContentContainerRows]
+TOSCA_PL_CONTENTCONTAINERROWS=
+
+# PL[ContentFormat]
+TOSCA_PL_CONTENTFORMAT=
+
+# PL[ContentLabel]
+TOSCA_PL_CONTENTLABEL=
+
+# PL[ContentOrg]
+TOSCA_PL_CONTENTORG=
+
+# PL[ContentType]
+TOSCA_PL_CONTENTTYPE=
+
+# PL[CoumnLayout]
+TOSCA_PL_COUMNLAYOUT=
+
+# PL[Count]
+TOSCA_PL_COUNT=
+
+# PL[CustomLabel1]
+TOSCA_PL_CUSTOMLABEL1=
+
+# PL[CustomLabel1Bold]
+TOSCA_PL_CUSTOMLABEL1BOLD=
+
+# PL[CustomLabel2]
+TOSCA_PL_CUSTOMLABEL2=
+
+# PL[CustomOpeninNewwindow]
+TOSCA_PL_CUSTOMOPENINNEWWINDOW=
+
+# PL[DEP]
+TOSCA_PL_DEP=
+
+# PL[Decorative]
+TOSCA_PL_DECORATIVE=
+
+# PL[DecorativeImage]
+TOSCA_PL_DECORATIVEIMAGE=
+
+# PL[DepName]
+TOSCA_PL_DEPNAME=
+
+# PL[DepTitle]
+TOSCA_PL_DEPTITLE=
+
+# PL[Desc]
+TOSCA_PL_DESC=
+
+# PL[Description]
+TOSCA_PL_DESCRIPTION=
+
+# PL[DesktopFallback]
+TOSCA_PL_DESKTOPFALLBACK=
+
+# PL[DesktopFallbackLink]
+TOSCA_PL_DESKTOPFALLBACKLINK=
+
+# PL[Direction]
+TOSCA_PL_DIRECTION=
+
+# PL[DisChannel]
+TOSCA_PL_DISCHANNEL=
+
+# PL[Display Link as button]
+TOSCA_PL_DISPLAY_LINK_AS_BUTTON=
+
+# PL[Display Promos]
+TOSCA_PL_DISPLAY_PROMOS=
+
+# PL[Display as 1:1]
+TOSCA_PL_DISPLAY_AS_1_1=
+
+# PL[DisplayFilters]
+TOSCA_PL_DISPLAYFILTERS=
+
+# PL[Download Label]
+TOSCA_PL_DOWNLOAD_LABEL=
+
+# PL[Download Link]
+TOSCA_PL_DOWNLOAD_LINK=
+
+# PL[DownloadCount]
+TOSCA_PL_DOWNLOADCOUNT=
+
+# PL[DownloadLink]
+TOSCA_PL_DOWNLOADLINK=
+
+# PL[DownloadLink1]
+TOSCA_PL_DOWNLOADLINK1=
+
+# PL[DownloadLink2]
+TOSCA_PL_DOWNLOADLINK2=
+
+# PL[DownloadLinkLabel]
+TOSCA_PL_DOWNLOADLINKLABEL=
+
+# PL[DownloadTitle]
+TOSCA_PL_DOWNLOADTITLE=
+
+# PL[DwndTitle]
+TOSCA_PL_DWNDTITLE=
+
+# PL[DynamicPromo]
+TOSCA_PL_DYNAMICPROMO=
+
+# PL[DynamicPromos]
+TOSCA_PL_DYNAMICPROMOS=
+
+# PL[Easing]
+TOSCA_PL_EASING=
+
+# PL[EditCustomForm]
+TOSCA_PL_EDITCUSTOMFORM=
+
+# PL[Effect]
+TOSCA_PL_EFFECT=
+
+# PL[Effects]
+TOSCA_PL_EFFECTS=
+
+# PL[ElementIndex]
+TOSCA_PL_ELEMENTINDEX=
+
+# PL[ElementName]
+TOSCA_PL_ELEMENTNAME=
+
+# PL[Email]
+TOSCA_PL_EMAIL=
+
+# PL[EmailAddress]
+TOSCA_PL_EMAILADDRESS=
+
+# PL[Enable H tags on profile name]
+TOSCA_PL_ENABLE_H_TAGS_ON_PROFILE_NAME=
+
+# PL[Enable animation]
+TOSCA_PL_ENABLE_ANIMATION=
+
+# PL[EnableDownload]
+TOSCA_PL_ENABLEDOWNLOAD=
+
+# PL[EnableExpGateWay]
+TOSCA_PL_ENABLEEXPGATEWAY=
+
+# PL[EnableModal]
+TOSCA_PL_ENABLEMODAL=
+
+# PL[EnableNewWindow]
+TOSCA_PL_ENABLENEWWINDOW=
+
+# PL[EnableSecondaryFontStylingDesc]
+TOSCA_PL_ENABLESECONDARYFONTSTYLINGDESC=
+
+# PL[EndButtonLabel]
+TOSCA_PL_ENDBUTTONLABEL=
+
+# PL[EndDescription]
+TOSCA_PL_ENDDESCRIPTION=
+
+# PL[EndExternalLink]
+TOSCA_PL_ENDEXTERNALLINK=
+
+# PL[EndLink]
+TOSCA_PL_ENDLINK=
+
+# PL[EndSubtitle]
+TOSCA_PL_ENDSUBTITLE=
+
+# PL[EndTitle]
+TOSCA_PL_ENDTITLE=
+
+# PL[Episode]
+TOSCA_PL_EPISODE=
+
+# PL[Episodes]
+TOSCA_PL_EPISODES=
+
+# PL[Event]
+TOSCA_PL_EVENT=
+
+# PL[EventDate]
+TOSCA_PL_EVENTDATE=
+
+# PL[EventTitle]
+TOSCA_PL_EVENTTITLE=
+
+# PL[Ext Email Sub]
+TOSCA_PL_EXT_EMAIL_SUB=
+
+# PL[Ext Email Temp Path]
+TOSCA_PL_EXT_EMAIL_TEMP_PATH=
+
+# PL[External link]
+TOSCA_PL_EXTERNAL_LINK=
+
+# PL[ExternalLink]
+TOSCA_PL_EXTERNALLINK=
+
+# PL[ExternalPageTitle]
+TOSCA_PL_EXTERNALPAGETITLE=
+
+# PL[FallBackImgDesktop]
+TOSCA_PL_FALLBACKIMGDESKTOP=
+
+# PL[FallBackImgMobile]
+TOSCA_PL_FALLBACKIMGMOBILE=
+
+# PL[Fallback-img]
+TOSCA_PL_FALLBACK_IMG=
+
+# PL[FallbackImage]
+TOSCA_PL_FALLBACKIMAGE=
+
+# PL[FirstName]
+TOSCA_PL_FIRSTNAME=
+
+# PL[Flexible margins]
+TOSCA_PL_FLEXIBLE_MARGINS=
+
+# PL[FontColor]
+TOSCA_PL_FONTCOLOR=
+
+# PL[Get Content]
+TOSCA_PL_GET_CONTENT=
+
+# PL[Get Desp]
+TOSCA_PL_GET_DESP=
+
+# PL[Get Image]
+TOSCA_PL_GET_IMAGE=
+
+# PL[Get Label]
+TOSCA_PL_GET_LABEL=
+
+# PL[Get Title]
+TOSCA_PL_GET_TITLE=
+
+# PL[Get title from DAM asset]
+TOSCA_PL_GET_TITLE_FROM_DAM_ASSET=
+
+# PL[GetDesc]
+TOSCA_PL_GETDESC=
+
+# PL[GetDescription]
+TOSCA_PL_GETDESCRIPTION=
+
+# PL[GetImage]
+TOSCA_PL_GETIMAGE=
+
+# PL[GetSubtitle]
+TOSCA_PL_GETSUBTITLE=
+
+# PL[GetThumbnailImage]
+TOSCA_PL_GETTHUMBNAILIMAGE=
+
+# PL[GetTitle]
+TOSCA_PL_GETTITLE=
+
+# PL[Global content]
+TOSCA_PL_GLOBAL_CONTENT=
+
+# PL[Gradient/Overlay]
+TOSCA_PL_GRADIENT_OVERLAY=
+
+# PL[GridCount]
+TOSCA_PL_GRIDCOUNT=
+
+# PL[GridLayout]
+TOSCA_PL_GRIDLAYOUT=
+
+# PL[GridType]
+TOSCA_PL_GRIDTYPE=
+
+# PL[HeaderType]
+TOSCA_PL_HEADERTYPE=
+
+# PL[Height]
+TOSCA_PL_HEIGHT=
+
+# PL[Hide Container]
+TOSCA_PL_HIDE_CONTAINER=
+
+# PL[HideActionBtn]
+TOSCA_PL_HIDEACTIONBTN=
+
+# PL[HideDescription]
+TOSCA_PL_HIDEDESCRIPTION=
+
+# PL[HideInPageNavLink]
+TOSCA_PL_HIDEINPAGENAVLINK=
+
+# PL[HideModal]
+TOSCA_PL_HIDEMODAL=
+
+# PL[HideSubtitle]
+TOSCA_PL_HIDESUBTITLE=
+
+# PL[HideTitle]
+TOSCA_PL_HIDETITLE=
+
+# PL[HideTitleDesc]
+TOSCA_PL_HIDETITLEDESC=
+
+# PL[Hideshare]
+TOSCA_PL_HIDESHARE=
+
+# PL[Hit-PromoTabName]
+TOSCA_PL_HIT_PROMOTABNAME=
+
+# PL[ID]
+TOSCA_PL_ID=
+
+# PL[Icon]
+TOSCA_PL_ICON=
+
+# PL[Image]
+TOSCA_PL_IMAGE=
+
+# PL[Image Height]
+TOSCA_PL_IMAGE_HEIGHT=
+
+# PL[Image Position]
+TOSCA_PL_IMAGE_POSITION=
+
+# PL[Image Width]
+TOSCA_PL_IMAGE_WIDTH=
+
+# PL[Image alt text]
+TOSCA_PL_IMAGE_ALT_TEXT=
+
+# PL[Image height]
+TOSCA_PL_IMAGE_HEIGHT=
+
+# PL[Image height *]
+TOSCA_PL_IMAGE_HEIGHT=
+
+# PL[Image is Decorative]
+TOSCA_PL_IMAGE_IS_DECORATIVE=
+
+# PL[Image path]
+TOSCA_PL_IMAGE_PATH=
+
+# PL[Image width]
+TOSCA_PL_IMAGE_WIDTH=
+
+# PL[ImageAlign]
+TOSCA_PL_IMAGEALIGN=
+
+# PL[ImageCounter]
+TOSCA_PL_IMAGECOUNTER=
+
+# PL[ImageDecorative]
+TOSCA_PL_IMAGEDECORATIVE=
+
+# PL[ImageHeight]
+TOSCA_PL_IMAGEHEIGHT=
+
+# PL[ImageID]
+TOSCA_PL_IMAGEID=
+
+# PL[ImageLink]
+TOSCA_PL_IMAGELINK=
+
+# PL[ImageName]
+TOSCA_PL_IMAGENAME=
+
+# PL[ImagePath]
+TOSCA_PL_IMAGEPATH=
+
+# PL[ImagePathCount]
+TOSCA_PL_IMAGEPATHCOUNT=
+
+# PL[ImageResolution]
+TOSCA_PL_IMAGERESOLUTION=
+
+# PL[ImageSource1]
+TOSCA_PL_IMAGESOURCE1=
+
+# PL[ImageSource2]
+TOSCA_PL_IMAGESOURCE2=
+
+# PL[ImageSource3]
+TOSCA_PL_IMAGESOURCE3=
+
+# PL[ImageSource4]
+TOSCA_PL_IMAGESOURCE4=
+
+# PL[ImageSrc]
+TOSCA_PL_IMAGESRC=
+
+# PL[ImageType]
+TOSCA_PL_IMAGETYPE=
+
+# PL[ImageWidth]
+TOSCA_PL_IMAGEWIDTH=
+
+# PL[ImgAlign]
+TOSCA_PL_IMGALIGN=
+
+# PL[ImgDecorative]
+TOSCA_PL_IMGDECORATIVE=
+
+# PL[ImgPath]
+TOSCA_PL_IMGPATH=
+
+# PL[ImgSrc]
+TOSCA_PL_IMGSRC=
+
+# PL[ImgType]
+TOSCA_PL_IMGTYPE=
+
+# PL[Index]
+TOSCA_PL_INDEX=
+
+# PL[IndustriesValue3]
+TOSCA_PL_INDUSTRIESVALUE3=
+
+# PL[Industry]
+TOSCA_PL_INDUSTRY=
+
+# PL[InfoSubtitle]
+TOSCA_PL_INFOSUBTITLE=
+
+# PL[InfoTitle]
+TOSCA_PL_INFOTITLE=
+
+# PL[Infogram Description]
+TOSCA_PL_INFOGRAM_DESCRIPTION=
+
+# PL[InfogramID]
+TOSCA_PL_INFOGRAMID=
+
+# PL[InfogramType]
+TOSCA_PL_INFOGRAMTYPE=
+
+# PL[InitialText]
+TOSCA_PL_INITIALTEXT=
+
+# PL[Int Email]
+TOSCA_PL_INT_EMAIL=
+
+# PL[Int Email Sub]
+TOSCA_PL_INT_EMAIL_SUB=
+
+# PL[Int Email Temp Path]
+TOSCA_PL_INT_EMAIL_TEMP_PATH=
+
+# PL[InternalPageTitle]
+TOSCA_PL_INTERNALPAGETITLE=
+
+# PL[Items to Disp]
+TOSCA_PL_ITEMS_TO_DISP=
+
+# PL[Items to Disp Initial]
+TOSCA_PL_ITEMS_TO_DISP_INITIAL=
+
+# PL[ItemsCount]
+TOSCA_PL_ITEMSCOUNT=
+
+# PL[ItemsToDis]
+TOSCA_PL_ITEMSTODIS=
+
+# PL[JobLevel]
+TOSCA_PL_JOBLEVEL=
+
+# PL[JobTitle]
+TOSCA_PL_JOBTITLE=
+
+# PL[Label]
+TOSCA_PL_LABEL=
+
+# PL[Label1]
+TOSCA_PL_LABEL1=
+
+# PL[Label2]
+TOSCA_PL_LABEL2=
+
+# PL[LabelCount]
+TOSCA_PL_LABELCOUNT=
+
+# PL[Lable]
+TOSCA_PL_LABLE=
+
+# PL[LastName]
+TOSCA_PL_LASTNAME=
+
+# PL[Layout]
+TOSCA_PL_LAYOUT=
+
+# PL[Link]
+TOSCA_PL_LINK=
+
+# PL[Link Label]
+TOSCA_PL_LINK_LABEL=
+
+# PL[Link path]
+TOSCA_PL_LINK_PATH=
+
+# PL[Link type]
+TOSCA_PL_LINK_TYPE=
+
+# PL[Link/anchor]
+TOSCA_PL_LINK_ANCHOR=
+
+# PL[Link1]
+TOSCA_PL_LINK1=
+
+# PL[Link2]
+TOSCA_PL_LINK2=
+
+# PL[Link3]
+TOSCA_PL_LINK3=
+
+# PL[LinkItems]
+TOSCA_PL_LINKITEMS=
+
+# PL[LinkLabel]
+TOSCA_PL_LINKLABEL=
+
+# PL[LinkListDesc]
+TOSCA_PL_LINKLISTDESC=
+
+# PL[LinkListItems]
+TOSCA_PL_LINKLISTITEMS=
+
+# PL[LinkListLabel]
+TOSCA_PL_LINKLISTLABEL=
+
+# PL[LinkListLabelCount]
+TOSCA_PL_LINKLISTLABELCOUNT=
+
+# PL[LinkListTitle]
+TOSCA_PL_LINKLISTTITLE=
+
+# PL[LinkLocation]
+TOSCA_PL_LINKLOCATION=
+
+# PL[LinkType]
+TOSCA_PL_LINKTYPE=
+
+# PL[LinklistTitle]
+TOSCA_PL_LINKLISTTITLE=
+
+# PL[ListImageCount]
+TOSCA_PL_LISTIMAGECOUNT=
+
+# PL[ListImageDesc]
+TOSCA_PL_LISTIMAGEDESC=
+
+# PL[ListImageIndex]
+TOSCA_PL_LISTIMAGEINDEX=
+
+# PL[ListImageTitle]
+TOSCA_PL_LISTIMAGETITLE=
+
+# PL[Location]
+TOSCA_PL_LOCATION=
+
+# PL[Location Applicable]
+TOSCA_PL_LOCATION_APPLICABLE=
+
+# PL[Loop video]
+TOSCA_PL_LOOP_VIDEO=
+
+# PL[MLinkTabName]
+TOSCA_PL_MLINKTABNAME=
+
+# PL[MainDescription]
+TOSCA_PL_MAINDESCRIPTION=
+
+# PL[MainSubtitle]
+TOSCA_PL_MAINSUBTITLE=
+
+# PL[MainTitle]
+TOSCA_PL_MAINTITLE=
+
+# PL[Market]
+TOSCA_PL_MARKET=
+
+# PL[Message]
+TOSCA_PL_MESSAGE=
+
+# PL[Message/Page]
+TOSCA_PL_MESSAGE_PAGE=
+
+# PL[MobFallbackLink]
+TOSCA_PL_MOBFALLBACKLINK=
+
+# PL[MobImage]
+TOSCA_PL_MOBIMAGE=
+
+# PL[MobImg]
+TOSCA_PL_MOBIMG=
+
+# PL[MobileFallBack]
+TOSCA_PL_MOBILEFALLBACK=
+
+# PL[MobileImg]
+TOSCA_PL_MOBILEIMG=
+
+# PL[Modal CB AltText]
+TOSCA_PL_MODAL_CB_ALTTEXT=
+
+# PL[Modal CB ImgHeight]
+TOSCA_PL_MODAL_CB_IMGHEIGHT=
+
+# PL[Modal CB ImgPath]
+TOSCA_PL_MODAL_CB_IMGPATH=
+
+# PL[Modal CB ImgWidth]
+TOSCA_PL_MODAL_CB_IMGWIDTH=
+
+# PL[Modal-advance|basic]
+TOSCA_PL_MODAL_ADVANCE_BASIC=
+
+# PL[Modal3rdPEDescription]
+TOSCA_PL_MODAL3RDPEDESCRIPTION=
+
+# PL[Modal3rdPESubtitle]
+TOSCA_PL_MODAL3RDPESUBTITLE=
+
+# PL[Modal3rdPETitle]
+TOSCA_PL_MODAL3RDPETITLE=
+
+# PL[ModalBtnLabel]
+TOSCA_PL_MODALBTNLABEL=
+
+# PL[ModalBtnLnk]
+TOSCA_PL_MODALBTNLNK=
+
+# PL[ModalCobranding]
+TOSCA_PL_MODALCOBRANDING=
+
+# PL[ModalCobrandingImagepath]
+TOSCA_PL_MODALCOBRANDINGIMAGEPATH=
+
+# PL[ModalConfigLabel]
+TOSCA_PL_MODALCONFIGLABEL=
+
+# PL[ModalDesc]
+TOSCA_PL_MODALDESC=
+
+# PL[ModalDescription]
+TOSCA_PL_MODALDESCRIPTION=
+
+# PL[ModalID]
+TOSCA_PL_MODALID=
+
+# PL[ModalImage]
+TOSCA_PL_MODALIMAGE=
+
+# PL[ModalImageAlign]
+TOSCA_PL_MODALIMAGEALIGN=
+
+# PL[ModalLabelCounter]
+TOSCA_PL_MODALLABELCOUNTER=
+
+# PL[ModalShowCobranding]
+TOSCA_PL_MODALSHOWCOBRANDING=
+
+# PL[ModalTitle]
+TOSCA_PL_MODALTITLE=
+
+# PL[ModalType]
+TOSCA_PL_MODALTYPE=
+
+# PL[Modalid]
+TOSCA_PL_MODALID=
+
+# PL[MoreAbtSpeaker]
+TOSCA_PL_MOREABTSPEAKER=
+
+# PL[MosaicSubtitle]
+TOSCA_PL_MOSAICSUBTITLE=
+
+# PL[MosaicTitle]
+TOSCA_PL_MOSAICTITLE=
+
+# PL[MosaicType]
+TOSCA_PL_MOSAICTYPE=
+
+# PL[Name]
+TOSCA_PL_NAME=
+
+# PL[No of slides]
+TOSCA_PL_NO_OF_SLIDES=
+
+# PL[NoImages]
+TOSCA_PL_NOIMAGES=
+
+# PL[NoOfColumns]
+TOSCA_PL_NOOFCOLUMNS=
+
+# PL[NoOfComp]
+TOSCA_PL_NOOFCOMP=
+
+# PL[NoOfRows]
+TOSCA_PL_NOOFROWS=
+
+# PL[NumOfColumns]
+TOSCA_PL_NUMOFCOLUMNS=
+
+# PL[OfficeDetailsCount]
+TOSCA_PL_OFFICEDETAILSCOUNT=
+
+# PL[OfficeLocation]
+TOSCA_PL_OFFICELOCATION=
+
+# PL[Open in(Same/New window)]
+TOSCA_PL_OPEN_IN_SAME_NEW_WINDOW=
+
+# PL[OpenIn]
+TOSCA_PL_OPENIN=
+
+# PL[OpenInNewWindow]
+TOSCA_PL_OPENINNEWWINDOW=
+
+# PL[OpenWindow]
+TOSCA_PL_OPENWINDOW=
+
+# PL[OpeninNewwindow]
+TOSCA_PL_OPENINNEWWINDOW=
+
+# PL[OtherLocation]
+TOSCA_PL_OTHERLOCATION=
+
+# PL[OtherLocationsText]
+TOSCA_PL_OTHERLOCATIONSTEXT=
+
+# PL[OverRideWidth]
+TOSCA_PL_OVERRIDEWIDTH=
+
+# PL[PC Subtitle]
+TOSCA_PL_PC_SUBTITLE=
+
+# PL[PC Title]
+TOSCA_PL_PC_TITLE=
+
+# PL[Page]
+TOSCA_PL_PAGE=
+
+# PL[Page link]
+TOSCA_PL_PAGE_LINK=
+
+# PL[PageLink]
+TOSCA_PL_PAGELINK=
+
+# PL[PageName]
+TOSCA_PL_PAGENAME=
+
+# PL[PageProp1]
+TOSCA_PL_PAGEPROP1=
+
+# PL[PageProp2]
+TOSCA_PL_PAGEPROP2=
+
+# PL[Path]
+TOSCA_PL_PATH=
+
+# PL[Phone]
+TOSCA_PL_PHONE=
+
+# PL[Photo]
+TOSCA_PL_PHOTO=
+
+# PL[PhotoConfiguration]
+TOSCA_PL_PHOTOCONFIGURATION=
+
+# PL[Platform]
+TOSCA_PL_PLATFORM=
+
+# PL[PlaylistID]
+TOSCA_PL_PLAYLISTID=
+
+# PL[Podcast Date]
+TOSCA_PL_PODCAST_DATE=
+
+# PL[Podcast Description]
+TOSCA_PL_PODCAST_DESCRIPTION=
+
+# PL[Podcast Download Opt]
+TOSCA_PL_PODCAST_DOWNLOAD_OPT=
+
+# PL[Podcast Title]
+TOSCA_PL_PODCAST_TITLE=
+
+# PL[PodcastDesc]
+TOSCA_PL_PODCASTDESC=
+
+# PL[PodcastID]
+TOSCA_PL_PODCASTID=
+
+# PL[PodcastType]
+TOSCA_PL_PODCASTTYPE=
+
+# PL[PostalCode]
+TOSCA_PL_POSTALCODE=
+
+# PL[PreloadImages]
+TOSCA_PL_PRELOADIMAGES=
+
+# PL[PrimaryFooter]
+TOSCA_PL_PRIMARYFOOTER=
+
+# PL[Profile]
+TOSCA_PL_PROFILE=
+
+# PL[Profile page configuration]
+TOSCA_PL_PROFILE_PAGE_CONFIGURATION=
+
+# PL[ProfileInitialView]
+TOSCA_PL_PROFILEINITIALVIEW=
+
+# PL[ProfileName]
+TOSCA_PL_PROFILENAME=
+
+# PL[ProfilePromosPerRow]
+TOSCA_PL_PROFILEPROMOSPERROW=
+
+# PL[ProfilePromostoDisp]
+TOSCA_PL_PROFILEPROMOSTODISP=
+
+# PL[ProfileRecord]
+TOSCA_PL_PROFILERECORD=
+
+# PL[ProfileTitle]
+TOSCA_PL_PROFILETITLE=
+
+# PL[ProfileUrl]
+TOSCA_PL_PROFILEURL=
+
+# PL[Promo link text]
+TOSCA_PL_PROMO_LINK_TEXT=
+
+# PL[PromoContainerCount]
+TOSCA_PL_PROMOCONTAINERCOUNT=
+
+# PL[PromoContainerHeading]
+TOSCA_PL_PROMOCONTAINERHEADING=
+
+# PL[PromoContainerTitle]
+TOSCA_PL_PROMOCONTAINERTITLE=
+
+# PL[PromoCount]
+TOSCA_PL_PROMOCOUNT=
+
+# PL[PromoDesc]
+TOSCA_PL_PROMODESC=
+
+# PL[PromoDescription]
+TOSCA_PL_PROMODESCRIPTION=
+
+# PL[PromoDetails]
+TOSCA_PL_PROMODETAILS=
+
+# PL[PromoLayout]
+TOSCA_PL_PROMOLAYOUT=
+
+# PL[PromoTitle]
+TOSCA_PL_PROMOTITLE=
+
+# PL[PromoType]
+TOSCA_PL_PROMOTYPE=
+
+# PL[Promos]
+TOSCA_PL_PROMOS=
+
+# PL[PublishDate]
+TOSCA_PL_PUBLISHDATE=
+
+# PL[Pull-quote]
+TOSCA_PL_PULL_QUOTE=
+
+# PL[PullQueDesc]
+TOSCA_PL_PULLQUEDESC=
+
+# PL[PullQuoteDesc]
+TOSCA_PL_PULLQUOTEDESC=
+
+# PL[PullQuoteIndex]
+TOSCA_PL_PULLQUOTEINDEX=
+
+# PL[PullQuoteTitle]
+TOSCA_PL_PULLQUOTETITLE=
+
+# PL[PullQuoteType]
+TOSCA_PL_PULLQUOTETYPE=
+
+# PL[ReadBio]
+TOSCA_PL_READBIO=
+
+# PL[ReadTime]
+TOSCA_PL_READTIME=
+
+# PL[RegionalSites]
+TOSCA_PL_REGIONALSITES=
+
+# PL[ResponsiveProfilePromo]
+TOSCA_PL_RESPONSIVEPROFILEPROMO=
+
+# PL[Role]
+TOSCA_PL_ROLE=
+
+# PL[RotatingImgPath]
+TOSCA_PL_ROTATINGIMGPATH=
+
+# PL[Rows]
+TOSCA_PL_ROWS=
+
+# PL[Rss Description]
+TOSCA_PL_RSS_DESCRIPTION=
+
+# PL[Rss Title]
+TOSCA_PL_RSS_TITLE=
+
+# PL[RssFeed]
+TOSCA_PL_RSSFEED=
+
+# PL[RssFeedID]
+TOSCA_PL_RSSFEEDID=
+
+# PL[RtnImagepath]
+TOSCA_PL_RTNIMAGEPATH=
+
+# PL[SEO/Social]
+TOSCA_PL_SEO_SOCIAL=
+
+# PL[ScrollIndex]
+TOSCA_PL_SCROLLINDEX=
+
+# PL[SearchItem]
+TOSCA_PL_SEARCHITEM=
+
+# PL[Secondary Footer]
+TOSCA_PL_SECONDARY_FOOTER=
+
+# PL[SecondaryLabel]
+TOSCA_PL_SECONDARYLABEL=
+
+# PL[SecondaryLink]
+TOSCA_PL_SECONDARYLINK=
+
+# PL[Sectional divider]
+TOSCA_PL_SECTIONAL_DIVIDER=
+
+# PL[Select External link]
+TOSCA_PL_SELECT_EXTERNAL_LINK=
+
+# PL[Select External site]
+TOSCA_PL_SELECT_EXTERNAL_SITE=
+
+# PL[Select Hide from recommendations]
+TOSCA_PL_SELECT_HIDE_FROM_RECOMMENDATIONS=
+
+# PL[Select Hide profile name]
+TOSCA_PL_SELECT_HIDE_PROFILE_NAME=
+
+# PL[Select Image is decorative]
+TOSCA_PL_SELECT_IMAGE_IS_DECORATIVE=
+
+# PL[Select Window]
+TOSCA_PL_SELECT_WINDOW=
+
+# PL[SelectCBModal]
+TOSCA_PL_SELECTCBMODAL=
+
+# PL[SelectExternalLink]
+TOSCA_PL_SELECTEXTERNALLINK=
+
+# PL[SelectModal]
+TOSCA_PL_SELECTMODAL=
+
+# PL[SelectSingleItemExpansion]
+TOSCA_PL_SELECTSINGLEITEMEXPANSION=
+
+# PL[Selected Icon]
+TOSCA_PL_SELECTED_ICON=
+
+# PL[Sessions]
+TOSCA_PL_SESSIONS=
+
+# PL[Share Label]
+TOSCA_PL_SHARE_LABEL=
+
+# PL[Sharelabel]
+TOSCA_PL_SHARELABEL=
+
+# PL[Show co-branding logo]
+TOSCA_PL_SHOW_CO_BRANDING_LOGO=
+
+# PL[Show/Hide Component]
+TOSCA_PL_SHOW_HIDE_COMPONENT=
+
+# PL[ShowCobranding]
+TOSCA_PL_SHOWCOBRANDING=
+
+# PL[ShowCobrandingImg]
+TOSCA_PL_SHOWCOBRANDINGIMG=
+
+# PL[Signature campaign]
+TOSCA_PL_SIGNATURE_CAMPAIGN=
+
+# PL[Site]
+TOSCA_PL_SITE=
+
+# PL[Site *]
+TOSCA_PL_SITE=
+
+# PL[Site language]
+TOSCA_PL_SITE_LANGUAGE=
+
+# PL[Site language *]
+TOSCA_PL_SITE_LANGUAGE=
+
+# PL[Site level configuration Tab]
+TOSCA_PL_SITE_LEVEL_CONFIGURATION_TAB=
+
+# PL[Size]
+TOSCA_PL_SIZE=
+
+# PL[Slides]
+TOSCA_PL_SLIDES=
+
+# PL[Social]
+TOSCA_PL_SOCIAL=
+
+# PL[Social Provider]
+TOSCA_PL_SOCIAL_PROVIDER=
+
+# PL[Social Provider *]
+TOSCA_PL_SOCIAL_PROVIDER=
+
+# PL[SocialLink]
+TOSCA_PL_SOCIALLINK=
+
+# PL[SpeakerDesc]
+TOSCA_PL_SPEAKERDESC=
+
+# PL[SpeakerJobTitle]
+TOSCA_PL_SPEAKERJOBTITLE=
+
+# PL[SpeakerName]
+TOSCA_PL_SPEAKERNAME=
+
+# PL[Speakers]
+TOSCA_PL_SPEAKERS=
+
+# PL[StickyTitle]
+TOSCA_PL_STICKYTITLE=
+
+# PL[Style]
+TOSCA_PL_STYLE=
+
+# PL[StyleBgType]
+TOSCA_PL_STYLEBGTYPE=
+
+# PL[Sub Menu]
+TOSCA_PL_SUB_MENU=
+
+# PL[SubBrand]
+TOSCA_PL_SUBBRAND=
+
+# PL[SubMenu]
+TOSCA_PL_SUBMENU=
+
+# PL[SubTitle]
+TOSCA_PL_SUBTITLE=
+
+# PL[SubType]
+TOSCA_PL_SUBTYPE=
+
+# PL[SubmitRfpLink]
+TOSCA_PL_SUBMITRFPLINK=
+
+# PL[Subtitle]
+TOSCA_PL_SUBTITLE=
+
+# PL[TabName]
+TOSCA_PL_TABNAME=
+
+# PL[TabNo]
+TOSCA_PL_TABNO=
+
+# PL[TemplateType]
+TOSCA_PL_TEMPLATETYPE=
+
+# PL[TestimonialAuthor]
+TOSCA_PL_TESTIMONIALAUTHOR=
+
+# PL[TestimonialName]
+TOSCA_PL_TESTIMONIALNAME=
+
+# PL[TestimonialText]
+TOSCA_PL_TESTIMONIALTEXT=
+
+# PL[TestimonialTitle]
+TOSCA_PL_TESTIMONIALTITLE=
+
+# PL[Text]
+TOSCA_PL_TEXT=
+
+# PL[Thank You Message]
+TOSCA_PL_THANK_YOU_MESSAGE=
+
+# PL[Thank You Page]
+TOSCA_PL_THANK_YOU_PAGE=
+
+# PL[Thirdpartyform]
+TOSCA_PL_THIRDPARTYFORM=
+
+# PL[ThumbnaiIImage]
+TOSCA_PL_THUMBNAIIIMAGE=
+
+# PL[Thumbnail]
+TOSCA_PL_THUMBNAIL=
+
+# PL[TileContent]
+TOSCA_PL_TILECONTENT=
+
+# PL[TileCount]
+TOSCA_PL_TILECOUNT=
+
+# PL[TileDescription]
+TOSCA_PL_TILEDESCRIPTION=
+
+# PL[TileImage]
+TOSCA_PL_TILEIMAGE=
+
+# PL[TileLink]
+TOSCA_PL_TILELINK=
+
+# PL[TileLinkType]
+TOSCA_PL_TILELINKTYPE=
+
+# PL[TileTitle]
+TOSCA_PL_TILETITLE=
+
+# PL[Title]
+TOSCA_PL_TITLE=
+
+# PL[TitleAlignment]
+TOSCA_PL_TITLEALIGNMENT=
+
+# PL[TokenURL]
+TOSCA_PL_TOKENURL=
+
+# PL[Topic]
+TOSCA_PL_TOPIC=
+
+# PL[Topmenu]
+TOSCA_PL_TOPMENU=
+
+# PL[TotalPromos]
+TOSCA_PL_TOTALPROMOS=
+
+# PL[TotalRows]
+TOSCA_PL_TOTALROWS=
+
+# PL[TranscriptLink]
+TOSCA_PL_TRANSCRIPTLINK=
+
+# PL[URL]
+TOSCA_PL_URL=
+
+# PL[Url]
+TOSCA_PL_URL=
+
+# PL[Variation]
+TOSCA_PL_VARIATION=
+
+# PL[VideoAsset]
+TOSCA_PL_VIDEOASSET=
+
+# PL[VideoDescription]
+TOSCA_PL_VIDEODESCRIPTION=
+
+# PL[VideoLayout]
+TOSCA_PL_VIDEOLAYOUT=
+
+# PL[VideoLink]
+TOSCA_PL_VIDEOLINK=
+
+# PL[VideoPlatform]
+TOSCA_PL_VIDEOPLATFORM=
+
+# PL[VideoTitle]
+TOSCA_PL_VIDEOTITLE=
+
+# PL[Videotype]
+TOSCA_PL_VIDEOTYPE=
+
+# PL[ViewMoreLabel]
+TOSCA_PL_VIEWMORELABEL=
+
+# PL[ViewName]
+TOSCA_PL_VIEWNAME=
+
+# PL[ViewmoreLinklabelPath]
+TOSCA_PL_VIEWMORELINKLABELPATH=
+
+# PL[Width]
+TOSCA_PL_WIDTH=
+
+# PL[YearRevenue]
+TOSCA_PL_YEARREVENUE=
+
+# PL[folder1]
+TOSCA_PL_FOLDER1=
+
+# PL[folder2]
+TOSCA_PL_FOLDER2=
+
+# PL[folder3]
+TOSCA_PL_FOLDER3=
+
+# PL[inAssociatedwithText]
+TOSCA_PL_INASSOCIATEDWITHTEXT=
+
+# PL[{B[List Item]}]
+TOSCA_PL_B_LIST_ITEM=
+
+# B[AnchorID{B[Counter]
+TOSCA_B_ANCHORID_B_COUNTER=
+
+# B[AnchorItem{B[Counter]
+TOSCA_B_ANCHORITEM_B_COUNTER=
+
+# B[AppDataPath]
+TOSCA_B_APPDATAPATH=
+
+# B[AuthorExtLink]
+TOSCA_B_AUTHOREXTLINK=
+
+# B[AuthorIntLink]
+TOSCA_B_AUTHORINTLINK=
+
+# B[BLevel{B[Counter]
+TOSCA_B_BLEVEL_B_COUNTER=
+
+# B[BgImgLink]
+TOSCA_B_BGIMGLINK=
+
+# B[BgStyle]
+TOSCA_B_BGSTYLE=
+
+# B[BgTypeValue]
+TOSCA_B_BGTYPEVALUE=
+
+# B[BreadcrumbLevel{B[Counter]
+TOSCA_B_BREADCRUMBLEVEL_B_COUNTER=
+
+# B[CTA V4]
+TOSCA_B_CTA_V4=
+
+# B[CTATitle]
+TOSCA_B_CTATITLE=
+
+# B[CTAv4Drag]
+TOSCA_B_CTAV4DRAG=
+
+# B[CTAv4Index]
+TOSCA_B_CTAV4INDEX=
+
+# B[CallOutText]
+TOSCA_B_CALLOUTTEXT=
+
+# B[CardDealerCount]
+TOSCA_B_CARDDEALERCOUNT=
+
+# B[ComponentName]
+TOSCA_B_COMPONENTNAME=
+
+# B[ContainerCount]
+TOSCA_B_CONTAINERCOUNT=
+
+# B[ContainerDIV]
+TOSCA_B_CONTAINERDIV=
+
+# B[Counter]
+TOSCA_B_COUNTER=
+
+# B[Counter1]
+TOSCA_B_COUNTER1=
+
+# B[DEP Link]
+TOSCA_B_DEP_LINK=
+
+# B[Date]
+TOSCA_B_DATE=
+
+# B[DepName]
+TOSCA_B_DEPNAME=
+
+# B[DepTitle]
+TOSCA_B_DEPTITLE=
+
+# B[DownloadsCount]
+TOSCA_B_DOWNLOADSCOUNT=
+
+# B[DynamicPromos]
+TOSCA_B_DYNAMICPROMOS=
+
+# B[EventDate]
+TOSCA_B_EVENTDATE=
+
+# B[EventTitle]
+TOSCA_B_EVENTTITLE=
+
+# B[ExternalPageTitle]
+TOSCA_B_EXTERNALPAGETITLE=
+
+# B[GetDyamicPromos]
+TOSCA_B_GETDYAMICPROMOS=
+
+# B[GridCount]
+TOSCA_B_GRIDCOUNT=
+
+# B[GridCountVal]
+TOSCA_B_GRIDCOUNTVAL=
+
+# B[Hit-PromoTabName]
+TOSCA_B_HIT_PROMOTABNAME=
+
+# B[IMG]
+TOSCA_B_IMG=
+
+# B[Image]
+TOSCA_B_IMAGE=
+
+# B[ImgSrc]
+TOSCA_B_IMGSRC=
+
+# B[Index]
+TOSCA_B_INDEX=
+
+# B[InfoSubtitle]
+TOSCA_B_INFOSUBTITLE=
+
+# B[InfoTitle]
+TOSCA_B_INFOTITLE=
+
+# B[InternalPageTitle]
+TOSCA_B_INTERNALPAGETITLE=
+
+# B[Item]
+TOSCA_B_ITEM=
+
+# B[ItemImage]
+TOSCA_B_ITEMIMAGE=
+
+# B[ItemNo]
+TOSCA_B_ITEMNO=
+
+# B[Items to Disp]
+TOSCA_B_ITEMS_TO_DISP=
+
+# B[ItemsToDis]
+TOSCA_B_ITEMSTODIS=
+
+# B[Itemsadded]
+TOSCA_B_ITEMSADDED=
+
+# B[Key{B[Counter]
+TOSCA_B_KEY_B_COUNTER=
+
+# B[LinkListLabel]
+TOSCA_B_LINKLISTLABEL=
+
+# B[ListImageDesc]
+TOSCA_B_LISTIMAGEDESC=
+
+# B[ListImageTitle]
+TOSCA_B_LISTIMAGETITLE=
+
+# B[LocationUrl]
+TOSCA_B_LOCATIONURL=
+
+# B[MLinkTabName]
+TOSCA_B_MLINKTABNAME=
+
+# B[NPromos]
+TOSCA_B_NPROMOS=
+
+# B[NRow]
+TOSCA_B_NROW=
+
+# B[NRows]
+TOSCA_B_NROWS=
+
+# B[Name]
+TOSCA_B_NAME=
+
+# B[NoImages]
+TOSCA_B_NOIMAGES=
+
+# B[NoOfColumns]
+TOSCA_B_NOOFCOLUMNS=
+
+# B[NoOfRows]
+TOSCA_B_NOOFROWS=
+
+# B[NoPromos]
+TOSCA_B_NOPROMOS=
+
+# B[NoRows]
+TOSCA_B_NOROWS=
+
+# B[PageLink]
+TOSCA_B_PAGELINK=
+
+# B[PageName]
+TOSCA_B_PAGENAME=
+
+# B[PageTitle]
+TOSCA_B_PAGETITLE=
+
+# B[PhotoConfiguration]
+TOSCA_B_PHOTOCONFIGURATION=
+
+# B[ProfileDiv]
+TOSCA_B_PROFILEDIV=
+
+# B[ProfileName]
+TOSCA_B_PROFILENAME=
+
+# B[ProfilePromosPerRow]
+TOSCA_B_PROFILEPROMOSPERROW=
+
+# B[ProfilePromostoDisp]
+TOSCA_B_PROFILEPROMOSTODISP=
+
+# B[PromoDiv]
+TOSCA_B_PROMODIV=
+
+# B[PromoDivCount]
+TOSCA_B_PROMODIVCOUNT=
+
+# B[PromoImg]
+TOSCA_B_PROMOIMG=
+
+# B[PromoLink]
+TOSCA_B_PROMOLINK=
+
+# B[Promos]
+TOSCA_B_PROMOS=
+
+# B[Promos1]
+TOSCA_B_PROMOS1=
+
+# B[Promov3Drag]
+TOSCA_B_PROMOV3DRAG=
+
+# B[Promov3Index]
+TOSCA_B_PROMOV3INDEX=
+
+# B[RandomAdd]
+TOSCA_B_RANDOMADD=
+
+# B[ReadDuration]
+TOSCA_B_READDURATION=
+
+# B[Rows]
+TOSCA_B_ROWS=
+
+# B[Selected Icon]
+TOSCA_B_SELECTED_ICON=
+
+# B[SessionId]
+TOSCA_B_SESSIONID=
+
+# B[Slides]
+TOSCA_B_SLIDES=
+
+# B[Subtitle]
+TOSCA_B_SUBTITLE=
+
+# B[TabName]
+TOSCA_B_TABNAME=
+
+# B[TestimonialAuthor]
+TOSCA_B_TESTIMONIALAUTHOR=
+
+# B[TestimonialLink]
+TOSCA_B_TESTIMONIALLINK=
+
+# B[TestimonialText]
+TOSCA_B_TESTIMONIALTEXT=
+
+# B[Text]
+TOSCA_B_TEXT=
+
+# B[TimeStamp]
+TOSCA_B_TIMESTAMP=
+
+# B[Title]
+TOSCA_B_TITLE=
+
+# B[Title1]
+TOSCA_B_TITLE1=
+
+# B[TotalPromos]
+TOSCA_B_TOTALPROMOS=
+
+# B[TotalRows]
+TOSCA_B_TOTALROWS=
+
+# B[Value{B[Counter]
+TOSCA_B_VALUE_B_COUNTER=
+
+# B[counter]
+TOSCA_B_COUNTER=
+
+# B[folder2]
+TOSCA_B_FOLDER2=
+
+# B[folder3]
+TOSCA_B_FOLDER3=
+
+# B[photo_configuration]
+TOSCA_B_PHOTO_CONFIGURATION=
+
+# B[photocollagecount]
+TOSCA_B_PHOTOCOLLAGECOUNT=
+
+# B[promocount]
+TOSCA_B_PROMOCOUNT=
+
+# CP[Author_Url]
+TOSCA_CP_AUTHOR_URL=
+
+# CP[Publish_Url]
+TOSCA_CP_PUBLISH_URL=
+
+# Self-healing (optional)
+# TOSCA_SELF_HEAL_ROUNDS=2
+# TOSCA_SELF_HEAL_TIMEOUT_MS=4000
+# TOSCA_SELF_HEAL_NO_FORCE=1   # default in playwright.config — no force click
+# TOSCA_SELF_HEAL_FORCE=1      # opt-in to force click last resort
+# AI Generated Code by Deloitte + Cursor (END)

@@ -1,0 +1,333 @@
+# AI Generated Code by Deloitte + Cursor (BEGIN)
+# Tosca buffers -> environment variables (copy to local shell or CI secrets -- never commit values)
+
+# PL[AnchorID]
+TOSCA_PL_ANCHORID=
+
+# PL[AttrName]
+TOSCA_PL_ATTRNAME=
+
+# PL[Audience]
+TOSCA_PL_AUDIENCE=
+
+# PL[Background color]
+TOSCA_PL_BACKGROUND_COLOR=
+
+# PL[BackgroundStyle]
+TOSCA_PL_BACKGROUNDSTYLE=
+
+# PL[BannerSize]
+TOSCA_PL_BANNERSIZE=
+
+# PL[BgImgSrc]
+TOSCA_PL_BGIMGSRC=
+
+# PL[BgType]
+TOSCA_PL_BGTYPE=
+
+# PL[ButtonTitle]
+TOSCA_PL_BUTTONTITLE=
+
+# PL[CTACount]
+TOSCA_PL_CTACOUNT=
+
+# PL[CTAIndex]
+TOSCA_PL_CTAINDEX=
+
+# PL[Columns]
+TOSCA_PL_COLUMNS=
+
+# PL[Container layout]
+TOSCA_PL_CONTAINER_LAYOUT=
+
+# PL[Content Alignment]
+TOSCA_PL_CONTENT_ALIGNMENT=
+
+# PL[Credits]
+TOSCA_PL_CREDITS=
+
+# PL[DesktopFallback]
+TOSCA_PL_DESKTOPFALLBACK=
+
+# PL[DisableInheritance]
+TOSCA_PL_DISABLEINHERITANCE=
+
+# PL[Display time zone *]
+TOSCA_PL_DISPLAY_TIME_ZONE_=
+
+# PL[ElementIndex]
+TOSCA_PL_ELEMENTINDEX=
+
+# PL[ElementName]
+TOSCA_PL_ELEMENTNAME=
+
+# PL[Email]
+TOSCA_PL_EMAIL=
+
+# PL[EnableInheritence]
+TOSCA_PL_ENABLEINHERITENCE=
+
+# PL[Event *]
+TOSCA_PL_EVENT_=
+
+# PL[EventSubType]
+TOSCA_PL_EVENTSUBTYPE=
+
+# PL[EventType]
+TOSCA_PL_EVENTTYPE=
+
+# PL[FontColor]
+TOSCA_PL_FONTCOLOR=
+
+# PL[Gradient/Overlay]
+TOSCA_PL_GRADIENT_OVERLAY=
+
+# PL[Hide Container]
+TOSCA_PL_HIDE_CONTAINER=
+
+# PL[ID]
+TOSCA_PL_ID=
+
+# PL[Icon]
+TOSCA_PL_ICON=
+
+# PL[Image *]
+TOSCA_PL_IMAGE_=
+
+# PL[ImagePathCount]
+TOSCA_PL_IMAGEPATHCOUNT=
+
+# PL[ImgType]
+TOSCA_PL_IMGTYPE=
+
+# PL[Index]
+TOSCA_PL_INDEX=
+
+# PL[InfoSubtitle]
+TOSCA_PL_INFOSUBTITLE=
+
+# PL[InfoTitle]
+TOSCA_PL_INFOTITLE=
+
+# PL[Job function]
+TOSCA_PL_JOB_FUNCTION=
+
+# PL[Label]
+TOSCA_PL_LABEL=
+
+# PL[LabelCount]
+TOSCA_PL_LABELCOUNT=
+
+# PL[Language]
+TOSCA_PL_LANGUAGE=
+
+# PL[Link]
+TOSCA_PL_LINK=
+
+# PL[LinkType]
+TOSCA_PL_LINKTYPE=
+
+# PL[ListImageCount]
+TOSCA_PL_LISTIMAGECOUNT=
+
+# PL[ListImageIndex]
+TOSCA_PL_LISTIMAGEINDEX=
+
+# PL[MobImage]
+TOSCA_PL_MOBIMAGE=
+
+# PL[MobileFallBack]
+TOSCA_PL_MOBILEFALLBACK=
+
+# PL[ModalLabelCounter]
+TOSCA_PL_MODALLABELCOUNTER=
+
+# PL[ModalSubtitle]
+TOSCA_PL_MODALSUBTITLE=
+
+# PL[ModalTitle]
+TOSCA_PL_MODALTITLE=
+
+# PL[Name]
+TOSCA_PL_NAME=
+
+# PL[OpenInNewWindow]
+TOSCA_PL_OPENINNEWWINDOW=
+
+# PL[Page]
+TOSCA_PL_PAGE=
+
+# PL[PageProp1]
+TOSCA_PL_PAGEPROP1=
+
+# PL[PageProp2]
+TOSCA_PL_PAGEPROP2=
+
+# PL[PostLink]
+TOSCA_PL_POSTLINK=
+
+# PL[PromoContainerCount]
+TOSCA_PL_PROMOCONTAINERCOUNT=
+
+# PL[PullQuoteDesc]
+TOSCA_PL_PULLQUOTEDESC=
+
+# PL[PullQuoteIndex]
+TOSCA_PL_PULLQUOTEINDEX=
+
+# PL[PullQuoteTitle]
+TOSCA_PL_PULLQUOTETITLE=
+
+# PL[RegLink]
+TOSCA_PL_REGLINK=
+
+# PL[RtnImagepath]
+TOSCA_PL_RTNIMAGEPATH=
+
+# PL[Session format *]
+TOSCA_PL_SESSION_FORMAT_=
+
+# PL[Session title *]
+TOSCA_PL_SESSION_TITLE_=
+
+# PL[Session type]
+TOSCA_PL_SESSION_TYPE=
+
+# PL[SessionDetails]
+TOSCA_PL_SESSIONDETAILS=
+
+# PL[Size]
+TOSCA_PL_SIZE=
+
+# PL[Speaker]
+TOSCA_PL_SPEAKER=
+
+# PL[StyleBgType]
+TOSCA_PL_STYLEBGTYPE=
+
+# PL[Sub Menu]
+TOSCA_PL_SUB_MENU=
+
+# PL[Subtitle]
+TOSCA_PL_SUBTITLE=
+
+# PL[Text]
+TOSCA_PL_TEXT=
+
+# PL[Time Format]
+TOSCA_PL_TIME_FORMAT=
+
+# PL[Title]
+TOSCA_PL_TITLE=
+
+# PL[TitleAlignment]
+TOSCA_PL_TITLEALIGNMENT=
+
+# PL[TokenURL]
+TOSCA_PL_TOKENURL=
+
+# PL[URL]
+TOSCA_PL_URL=
+
+# PL[Venue]
+TOSCA_PL_VENUE=
+
+# PL[VenueDetails]
+TOSCA_PL_VENUEDETAILS=
+
+# PL[VenueDetailsLink]
+TOSCA_PL_VENUEDETAILSLINK=
+
+# PL[VideoAsset]
+TOSCA_PL_VIDEOASSET=
+
+# PL[folder1]
+TOSCA_PL_FOLDER1=
+
+# PL[folder2]
+TOSCA_PL_FOLDER2=
+
+# PL[folder3]
+TOSCA_PL_FOLDER3=
+
+# B[AUTHOR_RQA]
+TOSCA_B_AUTHOR_RQA=
+
+# B[AUTHOR_STAGE]
+TOSCA_B_AUTHOR_STAGE=
+
+# B[BgTypeValue]
+TOSCA_B_BGTYPEVALUE=
+
+# B[Button]
+TOSCA_B_BUTTON=
+
+# B[CTAIndex]
+TOSCA_B_CTAINDEX=
+
+# B[Count]
+TOSCA_B_COUNT=
+
+# B[Counter]
+TOSCA_B_COUNTER=
+
+# B[EventName]
+TOSCA_B_EVENTNAME=
+
+# B[Hours]
+TOSCA_B_HOURS=
+
+# B[LabelIndex]
+TOSCA_B_LABELINDEX=
+
+# B[Langauage]
+TOSCA_B_LANGAUAGE=
+
+# B[Name]
+TOSCA_B_NAME=
+
+# B[PageTitle]
+TOSCA_B_PAGETITLE=
+
+# B[PostButton]
+TOSCA_B_POSTBUTTON=
+
+# B[PreButton]
+TOSCA_B_PREBUTTON=
+
+# B[SessionId]
+TOSCA_B_SESSIONID=
+
+# B[StartDate]
+TOSCA_B_STARTDATE=
+
+# B[TimeStamp]
+TOSCA_B_TIMESTAMP=
+
+# B[Title]
+TOSCA_B_TITLE=
+
+# B[TitleAlign]
+TOSCA_B_TITLEALIGN=
+
+# B[TitleAlignment]
+TOSCA_B_TITLEALIGNMENT=
+
+# B[folder2]
+TOSCA_B_FOLDER2=
+
+# B[folder3]
+TOSCA_B_FOLDER3=
+
+# CP[GrowthTokenURL]
+TOSCA_CP_GROWTHTOKENURL=
+
+# CP[Publish_Url]
+TOSCA_CP_PUBLISH_URL=
+
+# Self-healing (optional)
+# TOSCA_SELF_HEAL_ROUNDS=2
+# TOSCA_SELF_HEAL_TIMEOUT_MS=4000
+# TOSCA_SELF_HEAL_NO_FORCE=1   # default in playwright.config -- no force click
+# TOSCA_SELF_HEAL_FORCE=1      # opt-in to force click last resort
+# AI Generated Code by Deloitte + Cursor (END)

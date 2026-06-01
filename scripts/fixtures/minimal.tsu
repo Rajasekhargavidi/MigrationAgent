@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- AI Generated Code by Deloitte + Cursor (BEGIN) -->
-<Root>
-  <Step Name="OpenUrl" Value="https://example.com/start" ActionMode="Input" />
-  <Step Name="Submit" Value="{Click}" ActionMode="Input" />
-  <Step Name="Welcome" Value="*" ActionMode="Verify" />
-</Root>
-<!-- AI Generated Code by Deloitte + Cursor (END) -->
